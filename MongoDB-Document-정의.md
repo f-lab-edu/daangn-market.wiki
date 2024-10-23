@@ -3,9 +3,10 @@
 ```json
 {
 	"_id": "ObjectId",
-	"sender_id": "Long",
-	"receiver_id": "Long",
+	"seller_id": "Long",
+	"buyer_id": "Long",
 	"product_id": "Long",
+	"sender_id": "Long",
 	"type": "string",
 	"body": "string",
 	"timestamp": "Timestamp"
